@@ -126,4 +126,4 @@ def test_docker_compose_prod_file_exists(base_dir: Path,
         f'Убедитесь, что файл `{docker_compose_prod_file_name}` не содержит '
         'инструкции `build`.'
     )
-
+#Привет
